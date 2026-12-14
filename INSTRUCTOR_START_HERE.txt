@@ -1,0 +1,19 @@
+CMED TUTORING HUB - INSTRUCTOR QUICK START
+
+1. Extract this ZIP file.
+2. Install Python 3.10, 3.11, 3.12, or 3.13 if it is not already installed.
+3. Double-click start_cmed.cmd.
+4. Keep the Command Prompt window open while using the website.
+5. The website opens at http://localhost:8501.
+
+The first run needs internet access to install Python packages.
+
+DATABASE:
+The project uses the existing MySQL server configured in backend/.env.
+The instructor's computer must have network/VPN access to that server.
+The CMD launcher tests the database connection before starting Streamlit.
+If the test fails, database login/features will not work until server access
+and credentials are corrected.
+
+Do not move start_cmed.cmd out of the main project folder.
+Do not delete or rename backend/db.py or backend/.env.

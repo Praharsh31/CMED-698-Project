@@ -1,0 +1,22 @@
+# CMED Tutoring Hub - Python dependencies
+# Install from the project root with: python -m pip install -r requirements.txt
+
+# Main Streamlit application
+streamlit
+streamlit-extras
+extra-streamlit-components
+mysql-connector-python
+python-dotenv
+pandas
+bcrypt
+itsdangerous
+reportlab
+
+# Backend API (backend/api.py)
+fastapi
+uvicorn
+pydantic
+email-validator
+
+# Used by the archived Streamlit backup
+requests
